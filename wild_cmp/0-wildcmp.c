@@ -5,7 +5,8 @@
  * @s1: Première chaîne de caractères
  * @s2: Seconde chaîne de caractères (peut contenir '*')
  *
- * Return: 1 si les chaînes peuvent être considérées comme identiques, 0 sinon
+ * Return: 1 si les chaînes peuvent être considérées
+ * comme identiques, 0 sinon
  */
 int wildcmp(char *s1, char *s2)
 {
